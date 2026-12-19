@@ -1,0 +1,23 @@
+# Question 5: Left and Right Rotate an Array
+
+## Problem statement
+Rotate the array left and right by K positions. Both results are calculated from the original array.
+
+## Constraints
+See the assignment prompt supplied with this task. The program validates the principal array/matrix size limits in its input handling.
+
+## Input format
+The exact input format is demonstrated in `input.txt`.
+
+## Sample input
+```text
+5
+1 2 3 4 5
+2
+```
+
+## Expected output
+```text
+Left rotation: 3 4 5 1 2
+Right rotation: 4 5 1 2 3
+```

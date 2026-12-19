@@ -1,0 +1,21 @@
+# Question 11: Majority Element — Boyer-Moore Voting
+
+## Problem statement
+Find an element appearing more than N/2 times; print -1 if no majority element exists.
+
+## Constraints
+See the assignment prompt supplied with this task. The program validates the principal array/matrix size limits in its input handling.
+
+## Input format
+The exact input format is demonstrated in `input.txt`.
+
+## Sample input
+```text
+7
+2 2 1 1 2 2 4
+```
+
+## Expected output
+```text
+2
+```

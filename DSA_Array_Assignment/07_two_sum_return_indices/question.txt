@@ -1,0 +1,22 @@
+# Question 7: Two Sum — Return Indices
+
+## Problem statement
+Find the indices of two different elements whose sum equals the target. Exactly one solution is guaranteed.
+
+## Constraints
+See the assignment prompt supplied with this task. The program validates the principal array/matrix size limits in its input handling.
+
+## Input format
+The exact input format is demonstrated in `input.txt`.
+
+## Sample input
+```text
+4
+2 7 11 15
+9
+```
+
+## Expected output
+```text
+[0, 1]
+```

@@ -1,0 +1,23 @@
+# Question 8: Sum of the Right Diagonal of a Matrix
+
+## Problem statement
+Read a square matrix and calculate the sum of its right/secondary diagonal (top-right to bottom-left).
+
+## Constraints
+See the assignment prompt supplied with this task. The program validates the principal array/matrix size limits in its input handling.
+
+## Input format
+The exact input format is demonstrated in `input.txt`.
+
+## Sample input
+```text
+3
+1 2 3
+4 5 6
+7 8 9
+```
+
+## Expected output
+```text
+Right diagonal sum: 15
+```

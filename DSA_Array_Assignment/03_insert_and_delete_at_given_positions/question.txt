@@ -1,0 +1,24 @@
+# Question 3: Insert and Delete at Given Positions
+
+## Problem statement
+Insert an element at a 1-based position, then delete an element at a 1-based position from the updated array.
+
+## Constraints
+See the assignment prompt supplied with this task. The program validates the principal array/matrix size limits in its input handling.
+
+## Input format
+The exact input format is demonstrated in `input.txt`.
+
+## Sample input
+```text
+5
+10 20 30 40 50
+3 25
+5
+```
+
+## Expected output
+```text
+After insertion: 10 20 25 30 40 50
+After deletion: 10 20 25 40 50
+```

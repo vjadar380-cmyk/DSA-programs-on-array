@@ -1,0 +1,21 @@
+# Question 12: Maximum Sum of K Consecutive Elements — Sliding Window
+
+## Problem statement
+Find the maximum sum of any contiguous window containing exactly K elements. Print -1 if N is smaller than K.
+
+## Constraints
+See the assignment prompt supplied with this task. The program validates the principal array/matrix size limits in its input handling.
+
+## Input format
+The exact input format is demonstrated in `input.txt`.
+
+## Sample input
+```text
+5 3
+1 4 2 10 2
+```
+
+## Expected output
+```text
+16
+```

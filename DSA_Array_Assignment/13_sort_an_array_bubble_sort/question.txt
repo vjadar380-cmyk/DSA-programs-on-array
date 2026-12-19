@@ -1,0 +1,21 @@
+# Question 13: Sort an Array — Bubble Sort
+
+## Problem statement
+Sort the input array in ascending order using bubble sort.
+
+## Constraints
+See the assignment prompt supplied with this task. The program validates the principal array/matrix size limits in its input handling.
+
+## Input format
+The exact input format is demonstrated in `input.txt`.
+
+## Sample input
+```text
+6
+64 34 25 12 22 11
+```
+
+## Expected output
+```text
+11 12 22 25 34 64
+```

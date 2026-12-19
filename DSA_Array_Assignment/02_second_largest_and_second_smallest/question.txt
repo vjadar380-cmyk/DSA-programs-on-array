@@ -1,0 +1,22 @@
+# Question 2: Second Largest and Second Smallest
+
+## Problem statement
+Find the second-largest and second-smallest DISTINCT values. The input guarantees at least two distinct values.
+
+## Constraints
+See the assignment prompt supplied with this task. The program validates the principal array/matrix size limits in its input handling.
+
+## Input format
+The exact input format is demonstrated in `input.txt`.
+
+## Sample input
+```text
+7
+5 1 8 2 8 1 4
+```
+
+## Expected output
+```text
+Second smallest: 2
+Second largest: 5
+```
